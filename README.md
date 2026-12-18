@@ -3,7 +3,7 @@
 ## Overview
 
 2027년 정보처리산업기사 자격증 취득을 위한
-필기 및 실기 학습 내용을 정리하는 저장소입니다.
+필기 및 실기 학습 내용을 정리하는 저장소
 
 ## Study Goals
 
@@ -43,16 +43,6 @@
 5. 기출문제 풀이
 6. 오답 정리 및 반복 학습
 
-## Study Progress
-
-| 구분 | 진행 상태 |
-| --- | --- |
-| 필기 개념 학습 | Not Started |
-| 필기 기출문제 | Not Started |
-| 필기 시험 | Not Taken |
-| 실기 개념 학습 | Not Started |
-| 실기 기출문제 | Not Started |
-| 실기 시험 | Not Taken |
 
 ## Goal
 
